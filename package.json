@@ -1,0 +1,18 @@
+{
+  "name": "crytonix-multi-agent-claude",
+  "version": "1.0.0",
+  "description": "Crytonix AI Workshop: a simple multi-agent system (supervisor + specialists) with Claude in Node.js. Instructor / Author: Keerthivasan",
+  "author": "Keerthivasan",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node main.js",
+    "ui": "node server.js",
+    "demo": "node main.js \"Where is my order A1002? Also I want a refund for order A1001, the mouse stopped working.\" && node main.js \"Can I return order A1003?\" && node main.js \"Where is order A1001 and order A1002?\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.12.0",
+    "dotenv": "^18.0.0",
+    "express": "^5.1.0"
+  }
+}
